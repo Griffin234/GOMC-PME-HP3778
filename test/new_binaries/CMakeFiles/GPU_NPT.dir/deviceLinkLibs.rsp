@@ -1,0 +1,1 @@
+  -L"/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs"  -L"/wsu/el7/cuda/12.4/targets/x86_64-linux/lib"   -lcudadevrt -lcudart_static -lrt -lpthread -ldl 

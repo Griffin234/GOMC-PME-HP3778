@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/CMakeFiles/googletest"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/CMakeFiles/googletest.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/CMakeFiles/googletest-complete.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/src/googletest-stamp/googletest-build.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/src/googletest-stamp/googletest-configure.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/src/googletest-stamp/googletest-download.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/src/googletest-stamp/googletest-install.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/src/googletest-stamp/googletest-mkdir.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/src/googletest-stamp/googletest-patch.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/src/googletest-stamp/googletest-test.rule"
+		},
+		{
+			"file" : "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/src/googletest-stamp/googletest-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest"
+		],
+		"name" : "googletest"
+	}
+}

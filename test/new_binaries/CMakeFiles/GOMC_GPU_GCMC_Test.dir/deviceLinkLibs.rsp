@@ -1,0 +1,1 @@
+  -L"/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs"  -L"/wsu/el7/cuda/12.4/targets/x86_64-linux/lib"  lib/libgtest_main.a  lib/libgtest.a -lpthread -lcudadevrt -lcudart_static -lrt -ldl 

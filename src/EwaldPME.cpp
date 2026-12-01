@@ -268,7 +268,7 @@ void EwaldPME::BoxReciprocalSetup(const uint box, XYZArray const &molCoords) {
 void EwaldPME::UpdateGreenFunction(uint box, const BoxDimensions &axes,
                                    double *gf_out) {
   //green timer
-    auto start = chrono::steady_clock::now();
+ // auto start = chrono::steady_clock::now();
 
   int Kx = K_trial[box][0], Ky = K_trial[box][1], Kz = K_trial[box][2];
   int halfKz = Kz / 2 + 1;
@@ -282,8 +282,8 @@ void EwaldPME::UpdateGreenFunction(uint box, const BoxDimensions &axes,
 
 #ifdef GOMC_CUDA
 
-  CallUpdateGreenFunctionGPU(ff.particles->getCUDAVars(), Kx, Ky, Kz, halfKz,
-                             Lx, Ly, Lz, gf_out, vol, pre, bx, by, bz);
+ // CallUpdateGreenFunctionGPU(ff.particles->getCUDAVars(), Kx, Ky, Kz, halfKz,
+                            // Lx, Ly, Lz, gf_out, vol, pre, bx, by, bz);
 #else
 #ifdef _OPENMP
 #pragma omp parallel for default(none)                                         \
@@ -309,19 +309,19 @@ void EwaldPME::UpdateGreenFunction(uint box, const BoxDimensions &axes,
     }
   }
 #endif
-  //green timer
+  /*green timer
     auto end = chrono::steady_clock::now();
     auto time_green = end - start;
     auto time_green_us =
     chrono::duration_cast<chrono::microseconds>(time_green);
 
-    cout << "UpdateGreenFunction time: " << time_green_us.count() << " us. Box: " << box << endl; 
+    cout << "UpdateGreenFunction time: " << time_green_us.count() << " us. Box: " << box << endl; */
 }
 
 double EwaldPME::SumMeshEnergy(uint box, fftw_complex *S, Virial *virial,
                                bool useTrial) const {
-  /*SME timer
-   auto start = chrono::steady_clock::now(); */
+  //SME timer
+  // auto start = chrono::steady_clock::now();
 
   int Kx = useTrial ? K_trial[box][0] : K[box][0];
   int Ky = useTrial ? K_trial[box][1] : K[box][1];
@@ -706,7 +706,7 @@ void EwaldPME::backupMolCache() { return; }
 
 void EwaldPME::BoxForceReciprocal(XYZArray const &molCoords,
                                   XYZArray &atomForceRec, XYZArray &molForceRec,
-                                  uint box) {
+                                  int moveType, uint box) {
   if (box >= BOXES_WITH_U_NB || S_ref[box] == nullptr) return;
   UpdatePotentialMesh(box);
   int Kx = K[box][0], Ky = K[box][1], Kz = K[box][2];

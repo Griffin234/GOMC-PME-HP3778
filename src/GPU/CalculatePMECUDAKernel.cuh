@@ -21,8 +21,8 @@ void CallSumMeshEnergyGPU(VariablesCUDA *vars);
 __global__ void UpdateVectorsAndRecipTermsKernel();
 
 __global__ void UpdateGreenFunctionKernel(
-    const double *__restrict__ gpu_bx, const double *__restrict__ gpu_by,
-    const double *__restrict__ gpu_bz, const double *__restrict__ gpu_finalVal,
+    const double *__restrict__ gpu_x, const double *__restrict__ gpu_y,
+    const double *__restrict__ gpu_z, double *__restrict__ gpu_gf_out,
     int Kx, int Ky, int Kz, int halfKz, double Lx, double Ly, double Lz,
     double vol, double pre);
 

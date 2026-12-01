@@ -1,0 +1,2 @@
+/wsu/el7/gnu9/9.1.0/root/usr/bin/ar qc ../../lib/libgmock_main.a CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+/wsu/el7/gnu9/9.1.0/root/usr/bin/ranlib ../../lib/libgmock_main.a

@@ -30,7 +30,8 @@ public:
   void CopyRecip(uint box) override;
   void RestoreMol(int molIndex) override; 
   void BoxForceReciprocal(XYZArray const &molCoords, XYZArray &atomForceRec,
-                          XYZArray &molForceRec, uint box) override;
+                          XYZArray &molForceRec, int moveType,
+                          uint box) override;
   Virial VirialReciprocal(Virial &virial, uint box) const override;
 
   // Per-move path (no FFT)

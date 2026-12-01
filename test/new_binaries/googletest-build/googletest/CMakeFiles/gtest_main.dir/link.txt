@@ -1,0 +1,2 @@
+/wsu/el7/gnu9/9.1.0/root/usr/bin/ar qc ../../lib/libgtest_main.a CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+/wsu/el7/gnu9/9.1.0/root/usr/bin/ranlib ../../lib/libgtest_main.a

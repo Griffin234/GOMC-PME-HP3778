@@ -109,6 +109,7 @@ public:
     gpu_wT22 = nullptr;
     gpu_wT23 = nullptr;
     gpu_wT33 = nullptr;
+    gpu_gf_out = nullptr;
     
     // setting lambda values to nullptr
     gpu_molIndex = nullptr;
@@ -169,6 +170,8 @@ public:
   double *gpu_mForceRecx, *gpu_mForceRecy, *gpu_mForceRecz;
   double *gpu_rMin, *gpu_expConst, *gpu_rMaxSq;
   double *gpu_rt_k_x, *gpu_rt_k_y, *gpu_rt_k_z;
+  double *gpu_gf_out;
+
 
   // lambda structure
   int *gpu_molIndex;

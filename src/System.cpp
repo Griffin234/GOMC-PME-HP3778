@@ -133,15 +133,15 @@ void System::Init(Setup &set) {
   std::string method = set.config.sys.elect.method;
 
 #ifdef GOMC_CUDA
-  if (method == "Ewald") {
+  if (method == "PME") {
+    std::cout << "Warning: " << method << " is not supported on the GPU.\n";
+    calcEwald = new EwaldPME(statV, *this); }
+  else if (method == "EwaldCached")
+    calcEwald = new EwaldCached(statV, *this);
+  else if (method == "Ewald")
     calcEwald = new Ewald(statV, *this);
-  } else if (method == "EwaldCached" || method == "PME") {
-    std::cout << "Warning: " << method
-              << " not supported on CUDA, falling back to standard Ewald.\n";
-    calcEwald = new Ewald(statV, *this);
-  } else {
+  else
     calcEwald = new NoEwald(statV, *this);
-  }
 #else
   if (method == "PME")
     calcEwald = new EwaldPME(statV, *this);

@@ -202,4 +202,3 @@ MACRO(TMPI_GET_SOURCE_LIST SRC_VARIABLE SRC_ROOT)
              ${SRC_ROOT}/numa_malloc.cpp   ${SRC_ROOT}/once.cpp)
     endif()
 ENDMACRO(TMPI_GET_SOURCE_LIST)
-

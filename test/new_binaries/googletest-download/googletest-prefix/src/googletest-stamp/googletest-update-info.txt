@@ -1,0 +1,7 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The patch step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command (connected)=/wsu/el7/pre-compiled/cmake/4.4.3/bin/cmake;-Dcan_fetch=YES;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/tmp/googletest-gitupdate.cmake
+command (disconnected)=/wsu/el7/pre-compiled/cmake/4.4.3/bin/cmake;-Dcan_fetch=NO;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-download/googletest-prefix/tmp/googletest-gitupdate.cmake
+work_dir=/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/googletest-src

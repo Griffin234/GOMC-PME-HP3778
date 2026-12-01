@@ -7,6 +7,7 @@
 
 #include <vector>
 #include <cmath>
+#include <iostream>
 
 #include "BoxDimensions.h"
 #include "CUDAMemoryManager.cuh"
@@ -43,36 +44,44 @@ void CallUpdateGreenFunctionGPU(VariablesCUDA *vars, int Kx, int Ky, int Kz, int
 //cudaMemcpy required for bx, by, bz, and gf_out
 //Check for correct {&, *} in passing pointer var gf_out
 //'SIZE' is a placeholder
+  std::cout << "HELP!!! HELP ME!!!!" << std::endl;
+  int N_complex = Kx * Ky * halfKz;
 
-    cudaMemcpy(vars->gpu_bx, bx.data(), bx.size() * sizeof(double), 
+    cudaMemcpy(vars->gpu_x, bx.data(), bx.size() * sizeof(double), 
                cudaMemcpyHostToDevice);
-    cudaMemcpy(vars->gpu_by, by.data(), by.size() * sizeof(double),
+    cudaMemcpy(vars->gpu_y, by.data(), by.size() * sizeof(double),
                cudaMemcpyHostToDevice);
-    cudaMemcpy(vars->gpu_bz, bz.data(), bz.size() * sizeof(double),
+    cudaMemcpy(vars->gpu_z, bz.data(), bz.size() * sizeof(double),
                cudaMemcpyHostToDevice);
 //I think gf_out only contains one item
-    cudaMemcpy(vars->gpu_finalVal, gf_out, (sizeof(gf_out) / sizeof(gf_out[0])) * sizeof(double), 
-               cudaMemcpyHostToDevice);
+    CUMALLOC((void**)&vars->gpu_gf_out, N_complex * sizeof(double));
 
 #ifndef NDEBUG
   checkLastErrorCUDA(__FILE__, __LINE__);
 #endif
 
-    dim3 threadsPerBlock(8,8,8);
+    dim3 threadsPerBlock(8,8,4);
     dim3 blocksPerGrid(
       (Kx  + threadsPerBlock.x - 1) / threadsPerBlock.x,
       (Ky + threadsPerBlock.y - 1) / threadsPerBlock.y,
       (Kz  + threadsPerBlock.z - 1) / threadsPerBlock.z);
+
     UpdateGreenFunctionKernel<<<blocksPerGrid, threadsPerBlock>>>(
-	vars->gpu_bx, vars->gpu_by, vars->gpu_bz, vars->gpu_finalVal,
-	Kx, Ky, Kz, halfKz, Lx, Ly, Lz, vol, pre);
+      vars->gpu_x, vars->gpu_y, vars->gpu_z, vars->gpu_gf_out,
+      Kx, Ky, Kz, halfKz, Lx, Ly, Lz, vol, pre);
 
 #ifndef NDEBUG
   checkLastErrorCUDA(__FILE__, __LINE__);
 #endif
 
-    cudaMemcpy(gf_out, vars->gpu_finalVal, (sizeof(gf_out) / sizeof(gf_out[0])) * sizeof(double),
+    cudaMemcpy(gf_out, vars->gpu_gf_out, N_complex * sizeof(double),
                cudaMemcpyDeviceToHost);
+
+    CUFREE(vars->gpu_gf_out);
+    
+#ifndef NDEBUG
+  checkLastErrorCUDA(__FILE__, __LINE__);
+#endif
 }
 
 void CallSumMeshEnergyGPU(VariablesCUDA *vars)
@@ -95,8 +104,8 @@ __global__ void UpdateVectorsAndRecipTermsKernel()
 
 }
 
-__global__ void UpdateGreenFunctionKernel(const double *__restrict__ gpu_bx, const double *__restrict__ gpu_by,
-    const double *__restrict__ gpu_bz, const double *__restrict__ gpu_finalVal,
+__global__ void UpdateGreenFunctionKernel(const double *__restrict__ gpu_x, const double *__restrict__ gpu_y,
+    const double *__restrict__ gpu_z, double *__restrict__ gpu_gf_out,
     int Kx, int Ky, int Kz, int halfKz, double Lx, double Ly, double Lz,
     double vol, double pre)
 {
@@ -117,10 +126,10 @@ __global__ void UpdateGreenFunctionKernel(const double *__restrict__ gpu_bx, con
   double kSq = kx * kx + ky * ky + kz * kz;
   int idx = (x * Ky + y) * halfKz + z;
 
-  if (kSq == 0) {gpu_finalVal[idx] = 0.0;}
+  if (kSq == 0) {gpu_gf_out[idx] = 0.0;}
   else{
-    gpu_finalVal[idx] = num::qqFact * (4.0 * M_PI / (vol * kSq)) *
-                  exp(-pre * kSq) * gpu_bx[x] * gpu_by[y] * gpu_bz[z];
+    gpu_gf_out[idx] = num::qqFact * (4.0 * M_PI / (vol * kSq)) *
+                  exp(-pre * kSq) * gpu_x[x] * gpu_y[y] * gpu_z[z];
   }
 }
 

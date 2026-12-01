@@ -69,6 +69,3 @@ int main(void) {
       "Result of test for MPI_IN_PLACE")
   endif()
 ENDMACRO(GOMC_TEST_MPI_IN_PLACE VARIABLE)
-
-
-

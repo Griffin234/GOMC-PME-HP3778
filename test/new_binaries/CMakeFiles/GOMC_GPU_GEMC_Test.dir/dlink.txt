@@ -1,0 +1,1 @@
+/wsu/el7/cuda/12.4/bin/nvcc -forward-unknown-to-host-compiler -ccbin=/wsu/el7/gnu9/9.1.0/root/usr/bin/g++ -O3 -DNDEBUG -arch=all -Xcompiler=-fPIC -Wno-deprecated-gpu-targets -shared -dlink --options-file CMakeFiles/GOMC_GPU_GEMC_Test.dir/deviceObjects1.rsp -o CMakeFiles/GOMC_GPU_GEMC_Test.dir/cmake_device_link.o --options-file CMakeFiles/GOMC_GPU_GEMC_Test.dir/deviceLinkLibs.rsp

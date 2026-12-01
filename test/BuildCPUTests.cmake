@@ -8,6 +8,23 @@ if(GOMC_GTEST_MPI)
   find_package(MPI REQUIRED)
 endif()
 
+# Find and link FFTW3
+find_package(PkgConfig QUIET)
+if(PkgConfig_FOUND)
+  pkg_check_modules(FFTW3 QUIET fftw3)
+endif()
+if(NOT FFTW3_FOUND)
+  find_library(FFTW3_LIBRARIES NAMES fftw3 libfftw3 HINTS ${FFTW3_DIRS}/lib)
+  find_path(FFTW3_INCLUDE_DIRS NAMES fftw3.h HINTS ${FFTW3_DIRS}/include)
+  if(FFTW3_LIBRARIES)
+    set(FFTW3_FOUND TRUE)
+  endif()
+endif()
+if(NOT FFTW3_FOUND)
+  message(FATAL_ERROR "FFTW3 not found. Install libfftw3-dev or set FFTW3_LIBRARIES manually.")
+endif()
+message(STATUS "FFTW3 libraries: ${FFTW3_LIBRARIES}")
+
 function(add_ensemble_test name ENSEMBLE_ID ENSEMBLE_LABEL)
     set(flags "-DENSEMBLE=${ENSEMBLE_ID}")
 

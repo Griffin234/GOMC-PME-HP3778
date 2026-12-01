@@ -1,0 +1,1849 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+      - "/bin/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/uname"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/uname"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/uname"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/uname"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/uname"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/uname"
+      - "/wsu/el7/cuda/12.4/bin/uname"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/uname"
+      - "/wsu/home/hp/hp37/hp3778/boost/uname"
+      - "/usr/lib64/qt-3.3/bin/uname"
+      - "/opt/ohpc/pub/utils/prun/1.2/uname"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/uname"
+      - "/opt/ohpc/pub/bin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      The system is: Linux - 5.15.80-200.el7.x86_64 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:39 (_cmake_find_compiler)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_CUDA_COMPILER"
+    description: "CUDA compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nvcc"
+    candidate_directories:
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+    searched_directories:
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/nvcc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:39 (_cmake_find_compiler)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_CUDA_COMPILER"
+    description: "CUDA compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nvcc"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/nvcc"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/nvcc"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/nvcc"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/nvcc"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/nvcc"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/nvcc"
+    found: "/wsu/el7/cuda/12.4/bin/nvcc"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:1328 (message)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:99 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Checking whether the CUDA compiler is NVIDIA using "" matched "nvcc: [^
+      ]+ Cuda compiler driver":
+      nvcc: NVIDIA (R) Cuda compiler driver
+      Copyright (c) 2005-2024 NVIDIA Corporation
+      Built on Tue_Feb_27_16:19:38_PST_2024
+      Cuda compilation tools, release 12.4, V12.4.99
+      Build cuda_12.4.r12.4/compiler.33961263_0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:53 (__determine_compiler_id_test)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:163 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCUDACompilerId.cu.in"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/"
+    found: "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeCUDACompilerId.cu.in"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:53 (__determine_compiler_id_test)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:163 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Compiling the CUDA compiler identification source file "CMakeCUDACompilerId.cu" succeeded.
+      Compiler: /wsu/el7/cuda/12.4/bin/nvcc 
+      Build flags: 
+      Id flags: --keep;--keep-dir;tmp -v
+      
+      The output was:
+      0
+      #$ _NVVM_BRANCH_=nvvm
+      #$ _NVVM_BRANCH_SUFFIX_=
+      #$ _SPACE_= 
+      #$ _CUDART_=cudart
+      #$ _HERE_=/wsu/el7/cuda/12.4/bin
+      #$ _THERE_=/wsu/el7/cuda/12.4/bin
+      #$ _TARGET_SIZE_=
+      #$ _TARGET_DIR_=
+      #$ _TARGET_DIR_=targets/x86_64-linux
+      #$ TOP=/wsu/el7/cuda/12.4/bin/..
+      #$ NVVMIR_LIBRARY_DIR=/wsu/el7/cuda/12.4/bin/../nvvm/libdevice
+      #$ LD_LIBRARY_PATH=/wsu/el7/cuda/12.4/bin/../lib:/wsu/el7/gnu9/fftw/3.3.8/lib:/wsu/el7/cuda/12.4/lib64:/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9:/wsu/el7/gnu9/9.1.0/root/usr/lib:/wsu/el7/gnu9/9.1.0/root/usr/lib64:/wsu/el7/gnu9/9.1.0/root/usr/lib64/dyninst:/wsu/el7/gnu9/9.1.0/root/usr/lib/dyninst:/opt/rh/devtoolset-9/root/lib/gcc/x86_64-redhat-linux/9:/wsu/home/hp/hp37/hp3778/boost/stage/lib:/usr/lib64:/wsu/el7/gnu7/autotools/1.0/lib:/wsu/home/hp/hp37/hp3778/pythia8/lib:/wsu/home/hp/hp37/hp3778/root_build/lib:/wsu/home/hp/hp37/hp3778/HePMC3-3.2.5/hepmc3-install/lib64
+      #$ PATH=/wsu/el7/cuda/12.4/bin/../nvvm/bin:/wsu/el7/cuda/12.4/bin:/wsu/el7/pre-compiled/python/3.11/bin:/wsu/el7/pre-compiled/python/3.11/condabin:/wsu/el7/gnu9/fftw/3.3.8/bin:/wsu/el7/pre-compiled/cmake/4.4.3/bin:/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin:/wsu/el7/cuda/12.4/nsight-compute-2024.1.0:/wsu/el7/cuda/12.4/bin:/wsu/el7/gnu9/9.1.0/root/usr/bin:/wsu/home/hp/hp37/hp3778/boost:/usr/lib64/qt-3.3/bin:/opt/ohpc/pub/utils/prun/1.2:/wsu/el7/gnu7/autotools/1.0/bin:/opt/ohpc/pub/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/local/scripts/wsu:/wsu/home/hp/hp37/hp3778/bin:/opt/centos/devtoolset-1.1/root/usr/bin:/wsu/home/hp/hp37/hp3778/pythia8:/wsu/home/hp/hp37/hp3778/root_build:/usr/local/scripts/wsu
+      #$ INCLUDES="-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"  
+      #$ LIBRARIES=  "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"
+      #$ CUDAFE_FLAGS=
+      #$ PTXAS_FLAGS=
+      #$ rm tmp/a_dlink.reg.c
+      #$ gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" 
+      #$ cudafe++ --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" 
+      #$ gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" 
+      #$ cicc --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_52 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"
+      #$ ptxas -arch=sm_52 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_52.cubin" 
+      #$ fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=52,file=tmp/CMakeCUDACompilerId.sm_52.cubin" "--image3=kind=ptx,sm=52,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" 
+      #$ gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" 
+      #$ nvlink -m64 --arch=sm_52 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_52.cubin" --host-ccbin "gcc"
+      #$ fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=52,file=tmp/a_dlink.sm_52.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" 
+      #$ gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\"" -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -m64 "/wsu/el7/cuda/12.4/bin/crt/link.stub" -o "tmp/a_dlink.o" 
+      #$ g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" 
+      
+      
+      Compilation of the CUDA compiler identification source "CMakeCUDACompilerId.cu" produced "a.out"
+      
+      The CUDA compiler identification is NVIDIA, found in:
+        /wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/a.out
+      The host compiler identification is GNU
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/ar"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/ar"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/ar"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/ar"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/ar"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/ar"
+      - "/wsu/el7/cuda/12.4/bin/ar"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/ranlib"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/ranlib"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/ranlib"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/ranlib"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/ranlib"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/ranlib"
+      - "/wsu/el7/cuda/12.4/bin/ranlib"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/strip"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/strip"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/strip"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/strip"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/strip"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/strip"
+      - "/wsu/el7/cuda/12.4/bin/strip"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/ld"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/ld"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/ld"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/ld"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/ld"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/ld"
+      - "/wsu/el7/cuda/12.4/bin/ld"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/nm"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/nm"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/nm"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/nm"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/nm"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/nm"
+      - "/wsu/el7/cuda/12.4/bin/nm"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/objdump"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/objdump"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/objdump"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/objdump"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/objdump"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/objdump"
+      - "/wsu/el7/cuda/12.4/bin/objdump"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/objcopy"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/objcopy"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/objcopy"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/objcopy"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/objcopy"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/objcopy"
+      - "/wsu/el7/cuda/12.4/bin/objcopy"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/readelf"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/readelf"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/readelf"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/readelf"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/readelf"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/readelf"
+      - "/wsu/el7/cuda/12.4/bin/readelf"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/dlltool"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/dlltool"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/dlltool"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/dlltool"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/dlltool"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/dlltool"
+      - "/wsu/el7/cuda/12.4/bin/dlltool"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/dlltool"
+      - "/wsu/home/hp/hp37/hp3778/boost/dlltool"
+      - "/usr/lib64/qt-3.3/bin/dlltool"
+      - "/opt/ohpc/pub/utils/prun/1.2/dlltool"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/dlltool"
+      - "/opt/ohpc/pub/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/usr/local/scripts/wsu/dlltool"
+      - "/wsu/home/hp/hp37/hp3778/bin/dlltool"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/dlltool"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/dlltool"
+      - "/wsu/home/hp/hp37/hp3778/root_build/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/addr2line"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/addr2line"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/addr2line"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/addr2line"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/addr2line"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/addr2line"
+      - "/wsu/el7/cuda/12.4/bin/addr2line"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/pre-compiled/python/3.11/bin/tapi"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/tapi"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/tapi"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/tapi"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/tapi"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/tapi"
+      - "/wsu/el7/cuda/12.4/bin/tapi"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/tapi"
+      - "/wsu/home/hp/hp37/hp3778/boost/tapi"
+      - "/usr/lib64/qt-3.3/bin/tapi"
+      - "/opt/ohpc/pub/utils/prun/1.2/tapi"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/tapi"
+      - "/opt/ohpc/pub/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/sbin/tapi"
+      - "/usr/local/scripts/wsu/tapi"
+      - "/wsu/home/hp/hp37/hp3778/bin/tapi"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/tapi"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/tapi"
+      - "/wsu/home/hp/hp37/hp3778/root_build/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/Internal/CMakeNVCCParseImplicitInfo.cmake:110 (find_program)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:297 (cmake_nvcc_parse_implicit_info)"
+      - "CMakeLists.txt:13 (project)"
+    mode: "program"
+    variable: "_nvcc_find_host_link_launcher"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "g++"
+    candidate_directories:
+      - "/wsu/el7/cuda/12.4/nvvm/bin/"
+      - "/wsu/el7/cuda/12.4/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/bin/"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/"
+      - "/wsu/el7/gnu9/9.1.0/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/boost/"
+      - "/usr/lib64/qt-3.3/bin/"
+      - "/opt/ohpc/pub/utils/prun/1.2/"
+      - "/wsu/el7/gnu7/autotools/1.0/bin/"
+      - "/opt/ohpc/pub/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/scripts/wsu/"
+      - "/wsu/home/hp/hp37/hp3778/bin/"
+      - "/opt/centos/devtoolset-1.1/root/usr/bin/"
+      - "/wsu/home/hp/hp37/hp3778/pythia8/"
+      - "/wsu/home/hp/hp37/hp3778/root_build/"
+    searched_directories:
+      - "/wsu/el7/cuda/12.4/nvvm/bin/g++"
+      - "/wsu/el7/cuda/12.4/bin/g++"
+      - "/wsu/el7/pre-compiled/python/3.11/bin/g++"
+      - "/wsu/el7/pre-compiled/python/3.11/condabin/g++"
+      - "/wsu/el7/gnu9/fftw/3.3.8/bin/g++"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/bin/g++"
+      - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin/g++"
+      - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0/g++"
+    found: "/wsu/el7/gnu9/9.1.0/root/usr/bin/g++"
+    search_context:
+      ENV{PATH}:
+        - "/wsu/el7/pre-compiled/python/3.11/bin"
+        - "/wsu/el7/pre-compiled/python/3.11/condabin"
+        - "/wsu/el7/gnu9/fftw/3.3.8/bin"
+        - "/wsu/el7/pre-compiled/cmake/4.4.3/bin"
+        - "/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin"
+        - "/wsu/el7/cuda/12.4/nsight-compute-2024.1.0"
+        - "/wsu/el7/cuda/12.4/bin"
+        - "/wsu/el7/gnu9/9.1.0/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/boost"
+        - "/usr/lib64/qt-3.3/bin"
+        - "/opt/ohpc/pub/utils/prun/1.2"
+        - "/wsu/el7/gnu7/autotools/1.0/bin"
+        - "/opt/ohpc/pub/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/usr/local/scripts/wsu"
+        - "/wsu/home/hp/hp37/hp3778/bin"
+        - "/opt/centos/devtoolset-1.1/root/usr/bin"
+        - "/wsu/home/hp/hp37/hp3778/pythia8"
+        - "/wsu/home/hp/hp37/hp3778/root_build"
+        - "/usr/local/scripts/wsu"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/Internal/CMakeNVCCParseImplicitInfo.cmake:150 (message)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:297 (cmake_nvcc_parse_implicit_info)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Parsed CUDA nvcc implicit link information:
+        found 'PATH=' string: [/wsu/el7/cuda/12.4/bin/../nvvm/bin:/wsu/el7/cuda/12.4/bin:/wsu/el7/pre-compiled/python/3.11/bin:/wsu/el7/pre-compiled/python/3.11/condabin:/wsu/el7/gnu9/fftw/3.3.8/bin:/wsu/el7/pre-compiled/cmake/4.4.3/bin:/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin:/wsu/el7/cuda/12.4/nsight-compute-2024.1.0:/wsu/el7/cuda/12.4/bin:/wsu/el7/gnu9/9.1.0/root/usr/bin:/wsu/home/hp/hp37/hp3778/boost:/usr/lib64/qt-3.3/bin:/opt/ohpc/pub/utils/prun/1.2:/wsu/el7/gnu7/autotools/1.0/bin:/opt/ohpc/pub/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/local/scripts/wsu:/wsu/home/hp/hp37/hp3778/bin:/opt/centos/devtoolset-1.1/root/usr/bin:/wsu/home/hp/hp37/hp3778/pythia8:/wsu/home/hp/hp37/hp3778/root_build:/usr/local/scripts/wsu]
+        found 'LIBRARIES=' string: ["-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"]
+        found 'INCLUDES=' string: ["-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"  ]
+        no 'SYSTEM_INCLUDES=' string found in nvcc output:
+          #$ _NVVM_BRANCH_=nvvm
+          #$ _NVVM_BRANCH_SUFFIX_=
+          #$ _SPACE_= 
+          #$ _CUDART_=cudart
+          #$ _HERE_=/wsu/el7/cuda/12.4/bin
+          #$ _THERE_=/wsu/el7/cuda/12.4/bin
+          #$ _TARGET_SIZE_=
+          #$ _TARGET_DIR_=
+          #$ _TARGET_DIR_=targets/x86_64-linux
+          #$ TOP=/wsu/el7/cuda/12.4/bin/..
+          #$ NVVMIR_LIBRARY_DIR=/wsu/el7/cuda/12.4/bin/../nvvm/libdevice
+          #$ LD_LIBRARY_PATH=/wsu/el7/cuda/12.4/bin/../lib:/wsu/el7/gnu9/fftw/3.3.8/lib:/wsu/el7/cuda/12.4/lib64:/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9:/wsu/el7/gnu9/9.1.0/root/usr/lib:/wsu/el7/gnu9/9.1.0/root/usr/lib64:/wsu/el7/gnu9/9.1.0/root/usr/lib64/dyninst:/wsu/el7/gnu9/9.1.0/root/usr/lib/dyninst:/opt/rh/devtoolset-9/root/lib/gcc/x86_64-redhat-linux/9:/wsu/home/hp/hp37/hp3778/boost/stage/lib:/usr/lib64:/wsu/el7/gnu7/autotools/1.0/lib:/wsu/home/hp/hp37/hp3778/pythia8/lib:/wsu/home/hp/hp37/hp3778/root_build/lib:/wsu/home/hp/hp37/hp3778/HePMC3-3.2.5/hepmc3-install/lib64
+          #$ PATH=/wsu/el7/cuda/12.4/bin/../nvvm/bin:/wsu/el7/cuda/12.4/bin:/wsu/el7/pre-compiled/python/3.11/bin:/wsu/el7/pre-compiled/python/3.11/condabin:/wsu/el7/gnu9/fftw/3.3.8/bin:/wsu/el7/pre-compiled/cmake/4.4.3/bin:/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin:/wsu/el7/cuda/12.4/nsight-compute-2024.1.0:/wsu/el7/cuda/12.4/bin:/wsu/el7/gnu9/9.1.0/root/usr/bin:/wsu/home/hp/hp37/hp3778/boost:/usr/lib64/qt-3.3/bin:/opt/ohpc/pub/utils/prun/1.2:/wsu/el7/gnu7/autotools/1.0/bin:/opt/ohpc/pub/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/local/scripts/wsu:/wsu/home/hp/hp37/hp3778/bin:/opt/centos/devtoolset-1.1/root/usr/bin:/wsu/home/hp/hp37/hp3778/pythia8:/wsu/home/hp/hp37/hp3778/root_build:/usr/local/scripts/wsu
+          #$ INCLUDES="-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"  
+          #$ LIBRARIES=  "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"
+          #$ CUDAFE_FLAGS=
+          #$ PTXAS_FLAGS=
+          #$ rm tmp/a_dlink.reg.c
+          #$ gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" 
+          #$ cudafe++ --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" 
+          #$ gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" 
+          #$ cicc --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_52 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"
+          #$ ptxas -arch=sm_52 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_52.cubin" 
+          #$ fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=52,file=tmp/CMakeCUDACompilerId.sm_52.cubin" "--image3=kind=ptx,sm=52,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" 
+          #$ gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" 
+          #$ nvlink -m64 --arch=sm_52 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_52.cubin" --host-ccbin "gcc"
+          #$ fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=52,file=tmp/a_dlink.sm_52.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" 
+          #$ gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\"" -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -m64 "/wsu/el7/cuda/12.4/bin/crt/link.stub" -o "tmp/a_dlink.o" 
+          #$ g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" 
+          
+        considering line: [#$ rm tmp/a_dlink.reg.c]
+        considering line: [gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [cudafe++ --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" ]
+        considering line: [cicc --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_52 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"]
+        considering line: [ptxas -arch=sm_52 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_52.cubin" ]
+        considering line: [fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=52,file=tmp/CMakeCUDACompilerId.sm_52.cubin" "--image3=kind=ptx,sm=52,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" ]
+        considering line: [gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" ]
+        considering line: [nvlink -m64 --arch=sm_52 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_52.cubin" --host-ccbin "gcc"]
+          ignoring nvlink line
+        considering line: [fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=52,file=tmp/a_dlink.sm_52.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" ]
+        considering line: [gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\"" -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -m64 "/wsu/el7/cuda/12.4/bin/crt/link.stub" -o "tmp/a_dlink.o" ]
+        considering line: [g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          extracted link line: [g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+        considering line: []
+        extracted link launcher name: [g++]
+        found link launcher absolute path: [/wsu/el7/gnu9/9.1.0/root/usr/bin/g++]
+      
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        link line: [cuda-fake-ld g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          arg [cuda-fake-ld] ==> ignore
+          arg [g++] ==> ignore
+          arg [-D__CUDA_ARCH_LIST__=520] ==> ignore
+          arg [-D__NV_LEGACY_LAUNCH] ==> ignore
+          arg [-m64] ==> ignore
+          arg [-Wl,--start-group] ==> ignore
+          arg [tmp/a_dlink.o] ==> ignore
+          arg [tmp/CMakeCUDACompilerId.o] ==> ignore
+          arg [-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs] ==> dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs]
+          arg [-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib] ==> dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib]
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-Wl,--end-group] ==> ignore
+          arg [-o] ==> ignore
+          arg [a.out] ==> ignore
+        collapse library dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs] ==> [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs]
+        collapse library dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib] ==> [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl]
+        implicit objs: []
+        implicit dirs: [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs;/wsu/el7/cuda/12.4/targets/x86_64-linux/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/Internal/CMakeNVCCParseImplicitInfo.cmake:179 (message)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCUDACompiler.cmake:297 (cmake_nvcc_parse_implicit_info)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Parsed CUDA nvcc include information:
+        found 'PATH=' string: [/wsu/el7/cuda/12.4/bin/../nvvm/bin:/wsu/el7/cuda/12.4/bin:/wsu/el7/pre-compiled/python/3.11/bin:/wsu/el7/pre-compiled/python/3.11/condabin:/wsu/el7/gnu9/fftw/3.3.8/bin:/wsu/el7/pre-compiled/cmake/4.4.3/bin:/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin:/wsu/el7/cuda/12.4/nsight-compute-2024.1.0:/wsu/el7/cuda/12.4/bin:/wsu/el7/gnu9/9.1.0/root/usr/bin:/wsu/home/hp/hp37/hp3778/boost:/usr/lib64/qt-3.3/bin:/opt/ohpc/pub/utils/prun/1.2:/wsu/el7/gnu7/autotools/1.0/bin:/opt/ohpc/pub/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/local/scripts/wsu:/wsu/home/hp/hp37/hp3778/bin:/opt/centos/devtoolset-1.1/root/usr/bin:/wsu/home/hp/hp37/hp3778/pythia8:/wsu/home/hp/hp37/hp3778/root_build:/usr/local/scripts/wsu]
+        found 'LIBRARIES=' string: ["-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"]
+        found 'INCLUDES=' string: ["-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"  ]
+        no 'SYSTEM_INCLUDES=' string found in nvcc output:
+          #$ _NVVM_BRANCH_=nvvm
+          #$ _NVVM_BRANCH_SUFFIX_=
+          #$ _SPACE_= 
+          #$ _CUDART_=cudart
+          #$ _HERE_=/wsu/el7/cuda/12.4/bin
+          #$ _THERE_=/wsu/el7/cuda/12.4/bin
+          #$ _TARGET_SIZE_=
+          #$ _TARGET_DIR_=
+          #$ _TARGET_DIR_=targets/x86_64-linux
+          #$ TOP=/wsu/el7/cuda/12.4/bin/..
+          #$ NVVMIR_LIBRARY_DIR=/wsu/el7/cuda/12.4/bin/../nvvm/libdevice
+          #$ LD_LIBRARY_PATH=/wsu/el7/cuda/12.4/bin/../lib:/wsu/el7/gnu9/fftw/3.3.8/lib:/wsu/el7/cuda/12.4/lib64:/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9:/wsu/el7/gnu9/9.1.0/root/usr/lib:/wsu/el7/gnu9/9.1.0/root/usr/lib64:/wsu/el7/gnu9/9.1.0/root/usr/lib64/dyninst:/wsu/el7/gnu9/9.1.0/root/usr/lib/dyninst:/opt/rh/devtoolset-9/root/lib/gcc/x86_64-redhat-linux/9:/wsu/home/hp/hp37/hp3778/boost/stage/lib:/usr/lib64:/wsu/el7/gnu7/autotools/1.0/lib:/wsu/home/hp/hp37/hp3778/pythia8/lib:/wsu/home/hp/hp37/hp3778/root_build/lib:/wsu/home/hp/hp37/hp3778/HePMC3-3.2.5/hepmc3-install/lib64
+          #$ PATH=/wsu/el7/cuda/12.4/bin/../nvvm/bin:/wsu/el7/cuda/12.4/bin:/wsu/el7/pre-compiled/python/3.11/bin:/wsu/el7/pre-compiled/python/3.11/condabin:/wsu/el7/gnu9/fftw/3.3.8/bin:/wsu/el7/pre-compiled/cmake/4.4.3/bin:/wsu/el7/cuda/12.4/nsight-systems-2023.4.4/bin:/wsu/el7/cuda/12.4/nsight-compute-2024.1.0:/wsu/el7/cuda/12.4/bin:/wsu/el7/gnu9/9.1.0/root/usr/bin:/wsu/home/hp/hp37/hp3778/boost:/usr/lib64/qt-3.3/bin:/opt/ohpc/pub/utils/prun/1.2:/wsu/el7/gnu7/autotools/1.0/bin:/opt/ohpc/pub/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/local/scripts/wsu:/wsu/home/hp/hp37/hp3778/bin:/opt/centos/devtoolset-1.1/root/usr/bin:/wsu/home/hp/hp37/hp3778/pythia8:/wsu/home/hp/hp37/hp3778/root_build:/usr/local/scripts/wsu
+          #$ INCLUDES="-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"  
+          #$ LIBRARIES=  "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"
+          #$ CUDAFE_FLAGS=
+          #$ PTXAS_FLAGS=
+          #$ rm tmp/a_dlink.reg.c
+          #$ gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" 
+          #$ cudafe++ --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" 
+          #$ gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" 
+          #$ cicc --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_52 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"
+          #$ ptxas -arch=sm_52 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_52.cubin" 
+          #$ fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=52,file=tmp/CMakeCUDACompilerId.sm_52.cubin" "--image3=kind=ptx,sm=52,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" 
+          #$ gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" 
+          #$ nvlink -m64 --arch=sm_52 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_52.cubin" --host-ccbin "gcc"
+          #$ fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=52,file=tmp/a_dlink.sm_52.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" 
+          #$ gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\"" -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -m64 "/wsu/el7/cuda/12.4/bin/crt/link.stub" -o "tmp/a_dlink.o" 
+          #$ g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" 
+          
+        considering line: [#$ rm tmp/a_dlink.reg.c]
+        considering line: [gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [cudafe++ --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" ]
+        considering line: [cicc --c++14 --gnu_version=90301 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/4.4.3/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_52 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"]
+        considering line: [ptxas -arch=sm_52 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_52.cubin" ]
+        considering line: [fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=52,file=tmp/CMakeCUDACompilerId.sm_52.cubin" "--image3=kind=ptx,sm=52,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" ]
+        considering line: [gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" ]
+        considering line: [nvlink -m64 --arch=sm_52 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_52.cubin" --host-ccbin "gcc"]
+          ignoring nvlink line
+        considering line: [fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=52,file=tmp/a_dlink.sm_52.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" ]
+        considering line: [gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\"" -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=4 -D__CUDACC_VER_BUILD__=99 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=4 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -m64 "/wsu/el7/cuda/12.4/bin/crt/link.stub" -o "tmp/a_dlink.o" ]
+        considering line: [g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          extracted link line: [g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+        considering line: []
+        extracted link launcher name: [g++]
+        found link launcher absolute path: [/wsu/el7/gnu9/9.1.0/root/usr/bin/g++]
+      
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        link line: [cuda-fake-ld g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs" "-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          arg [cuda-fake-ld] ==> ignore
+          arg [g++] ==> ignore
+          arg [-D__CUDA_ARCH_LIST__=520] ==> ignore
+          arg [-D__NV_LEGACY_LAUNCH] ==> ignore
+          arg [-m64] ==> ignore
+          arg [-Wl,--start-group] ==> ignore
+          arg [tmp/a_dlink.o] ==> ignore
+          arg [tmp/CMakeCUDACompilerId.o] ==> ignore
+          arg [-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs] ==> dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs]
+          arg [-L/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib] ==> dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib]
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-Wl,--end-group] ==> ignore
+          arg [-o] ==> ignore
+          arg [a.out] ==> ignore
+        collapse library dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib/stubs] ==> [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs]
+        collapse library dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/lib] ==> [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl]
+        implicit objs: []
+        implicit dirs: [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs;/wsu/el7/cuda/12.4/targets/x86_64-linux/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeTestCUDACompiler.cmake:32 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:13 (project)"
+    checks:
+      - "Detecting CUDA compiler ABI info"
+    directories:
+      source: "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-1JJkV2"
+      binary: "/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-1JJkV2"
+    cmakeVariables:
+      CMAKE_CUDA_ARCHITECTURES: "52"
+      CMAKE_CUDA_FLAGS: ""
+      CMAKE_CUDA_FLAGS_DEBUG: "-g"
+      CMAKE_CUDA_RUNTIME_LIBRARY: "Static"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: ""
+    buildResult:
+      variable: "CMAKE_CUDA_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-1JJkV2'
+        
+        Run Build Command(s): /wsu/el7/pre-compiled/cmake/4.4.3/bin/cmake -E env VERBOSE=1 /wsu/el7/gnu9/9.1.0/root/usr/bin/gmake -f Makefile cmTC_6b2fc/fast
+        /wsu/el7/gnu9/9.1.0/root/usr/bin/gmake  -f CMakeFiles/cmTC_6b2fc.dir/build.make CMakeFiles/cmTC_6b2fc.dir/build
+        gmake[1]: Entering directory '/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-1JJkV2'
+        Building CUDA object CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o
+        /wsu/el7/cuda/12.4/bin/nvcc -forward-unknown-to-host-compiler   "--generate-code=arch=compute_52,code=[compute_52,sm_52]"   -Xcompiler=-v -MD -MT CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -MF CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o.d -x cu -c /wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeCUDACompilerABI.cu -o CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,lto --prefix=/opt/rh/devtoolset-9/root/usr --mandir=/opt/rh/devtoolset-9/root/usr/share/man --infodir=/opt/rh/devtoolset-9/root/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --with-linker-hash-style=gnu --with-default-libstdcxx-abi=gcc4-compatible --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-9.3.1-20200408/obj-x86_64-redhat-linux/isl-install --disable-libmpx --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux
+        Thread model: posix
+        gcc version 9.3.1 20200408 (Red Hat 9.3.1-2) (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=4' '-D' '__CUDACC_VER_BUILD__=99' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=4' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_00001aac_00000000-7_CMakeCUDACompilerABI.cpp1.ii' '-mtune=generic' '-march=x86-64'
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/cc1plus -E -quiet -v -I /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include -iprefix /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/ -D_GNU_SOURCE -D __CUDA_ARCH__=520 -D __CUDA_ARCH_LIST__=520 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=4 -D __CUDACC_VER_BUILD__=99 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=4 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeCUDACompilerABI.cu -o /tmp/tmpxft_00001aac_00000000-7_CMakeCUDACompilerABI.cpp1.ii -m64 -mtune=generic -march=x86-64
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include-fixed"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include-fixed"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include
+         /usr/local/include
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../include
+         /usr/include
+        End of search list.
+        COMPILER_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/
+        LIBRARY_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=4' '-D' '__CUDACC_VER_BUILD__=99' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=4' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_00001aac_00000000-7_CMakeCUDACompilerABI.cpp1.ii' '-mtune=generic' '-march=x86-64'
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,lto --prefix=/opt/rh/devtoolset-9/root/usr --mandir=/opt/rh/devtoolset-9/root/usr/share/man --infodir=/opt/rh/devtoolset-9/root/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --with-linker-hash-style=gnu --with-default-libstdcxx-abi=gcc4-compatible --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-9.3.1-20200408/obj-x86_64-redhat-linux/isl-install --disable-libmpx --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux
+        Thread model: posix
+        gcc version 9.3.1 20200408 (Red Hat 9.3.1-2) (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=4' '-D' '__CUDACC_VER_BUILD__=99' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=4' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_00001aac_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-mtune=generic' '-march=x86-64'
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/cc1plus -E -quiet -v -I /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include -iprefix /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/ -D_GNU_SOURCE -D __CUDA_ARCH_LIST__=520 -D __NV_LEGACY_LAUNCH -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=4 -D __CUDACC_VER_BUILD__=99 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=4 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeCUDACompilerABI.cu -o /tmp/tmpxft_00001aac_00000000-5_CMakeCUDACompilerABI.cpp4.ii -m64 -mtune=generic -march=x86-64
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include-fixed"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include-fixed"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include
+         /usr/local/include
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../include
+         /usr/include
+        End of search list.
+        COMPILER_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/
+        LIBRARY_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=4' '-D' '__CUDACC_VER_BUILD__=99' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=4' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_00001aac_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-mtune=generic' '-march=x86-64'
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,lto --prefix=/opt/rh/devtoolset-9/root/usr --mandir=/opt/rh/devtoolset-9/root/usr/share/man --infodir=/opt/rh/devtoolset-9/root/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --with-linker-hash-style=gnu --with-default-libstdcxx-abi=gcc4-compatible --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-9.3.1-20200408/obj-x86_64-redhat-linux/isl-install --disable-libmpx --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux
+        Thread model: posix
+        gcc version 9.3.1 20200408 (Red Hat 9.3.1-2) (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64'
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/cc1plus -quiet -v -I /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include -iprefix /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/ -D_GNU_SOURCE -D __CUDA_ARCH__=520 -D __CUDA_ARCH_LIST__=520 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS /tmp/tmpxft_00001aac_00000000-6_CMakeCUDACompilerABI.cudafe1.cpp -quiet -dumpbase tmpxft_00001aac_00000000-6_CMakeCUDACompilerABI.cudafe1.cpp -m64 -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -Wno-psabi -version -o /tmp/ccdUd5Cn.s
+        GNU C++14 (GCC) version 9.3.1 20200408 (Red Hat 9.3.1-2) (x86_64-redhat-linux)
+        	compiled by GNU C version 9.3.1 20200408 (Red Hat 9.3.1-2), GMP version 6.0.0, MPFR version 3.1.1, MPC version 1.0.1, isl version isl-0.16.1-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include-fixed"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward"
+        ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include-fixed"
+        ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include
+         /usr/local/include
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../include
+         /usr/include
+        End of search list.
+        GNU C++14 (GCC) version 9.3.1 20200408 (Red Hat 9.3.1-2) (x86_64-redhat-linux)
+        	compiled by GNU C version 9.3.1 20200408 (Red Hat 9.3.1-2), GMP version 6.0.0, MPFR version 3.1.1, MPC version 1.0.1, isl version isl-0.16.1-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: f9f1d407bd5ba6ce64aae66ae4d26681
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64'
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/as -v -I /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include --64 -o CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o /tmp/ccdUd5Cn.s
+        GNU assembler version 2.32 (x86_64-redhat-linux) using BFD version version 2.32-16.el7
+        COMPILER_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/
+        LIBRARY_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64'
+        Linking CUDA executable cmTC_6b2fc
+        /wsu/el7/pre-compiled/cmake/4.4.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6b2fc.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/wsu/el7/gnu9/9.1.0/root/usr/bin/g++
+        COLLECT_LTO_WRAPPER=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,lto --prefix=/opt/rh/devtoolset-9/root/usr --mandir=/opt/rh/devtoolset-9/root/usr/share/man --infodir=/opt/rh/devtoolset-9/root/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --with-linker-hash-style=gnu --with-default-libstdcxx-abi=gcc4-compatible --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-9.3.1-20200408/obj-x86_64-redhat-linux/isl-install --disable-libmpx --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux
+        Thread model: posix
+        gcc version 9.3.1 20200408 (Red Hat 9.3.1-2) (GCC) 
+        COMPILER_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/
+        LIBRARY_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_6b2fc' '-L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs' '-L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/collect2 -plugin /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/liblto_plugin.so -plugin-opt=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsyspPr.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6b2fc /lib/../lib64/crt1.o /lib/../lib64/crti.o /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../.. -v CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o /lib/../lib64/crtn.o
+        collect2 version 9.3.1 20200408 (Red Hat 9.3.1-2)
+        /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/ld -plugin /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/liblto_plugin.so -plugin-opt=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsyspPr.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6b2fc /lib/../lib64/crt1.o /lib/../lib64/crti.o /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../.. -v CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o /lib/../lib64/crtn.o
+        GNU ld version 2.32-16.el7
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_6b2fc' '-L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs' '-L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+        /wsu/el7/gnu9/9.1.0/root/usr/bin/g++ -v -Wl,-v CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -o cmTC_6b2fc  -lcudadevrt -lcudart_static -lrt -lpthread -ldl  -L"/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs" -L"/wsu/el7/cuda/12.4/targets/x86_64-linux/lib"
+        gmake[1]: Leaving directory '/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-1JJkV2'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeTestCUDACompiler.cmake:32 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Parsed CUDA implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include]
+          add: [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9]
+          add: [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux]
+          add: [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward]
+          add: [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include]
+          add: [/usr/local/include]
+          add: [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include] ==> [/wsu/el7/cuda/12.4/targets/x86_64-linux/include]
+        collapse include dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9] ==> [/wsu/el7/gnu9/9.1.0/root/usr/include/c++/9]
+        collapse include dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux] ==> [/wsu/el7/gnu9/9.1.0/root/usr/include/c++/9/x86_64-redhat-linux]
+        collapse include dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward] ==> [/wsu/el7/gnu9/9.1.0/root/usr/include/c++/9/backward]
+        collapse include dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include] ==> [/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../include] ==> [/wsu/el7/gnu9/9.1.0/root/usr/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/wsu/el7/cuda/12.4/targets/x86_64-linux/include;/wsu/el7/gnu9/9.1.0/root/usr/include/c++/9;/wsu/el7/gnu9/9.1.0/root/usr/include/c++/9/x86_64-redhat-linux;/wsu/el7/gnu9/9.1.0/root/usr/include/c++/9/backward;/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9/include;/usr/local/include;/wsu/el7/gnu9/9.1.0/root/usr/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeTestCUDACompiler.cmake:32 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Parsed CUDA implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-1JJkV2']
+        ignore line: []
+        ignore line: [Run Build Command(s): /wsu/el7/pre-compiled/cmake/4.4.3/bin/cmake -E env VERBOSE=1 /wsu/el7/gnu9/9.1.0/root/usr/bin/gmake -f Makefile cmTC_6b2fc/fast]
+        ignore line: [/wsu/el7/gnu9/9.1.0/root/usr/bin/gmake  -f CMakeFiles/cmTC_6b2fc.dir/build.make CMakeFiles/cmTC_6b2fc.dir/build]
+        ignore line: [gmake[1]: Entering directory '/wsu/home/hp/hp37/hp3778/honors-thesis/GOMC-PME-HP3778/bin/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-1JJkV2']
+        ignore line: [Building CUDA object CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o]
+        ignore line: [/wsu/el7/cuda/12.4/bin/nvcc -forward-unknown-to-host-compiler   "--generate-code=arch=compute_52 code=[compute_52 sm_52]"   -Xcompiler=-v -MD -MT CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -MF CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o.d -x cu -c /wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeCUDACompilerABI.cu -o CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran lto --prefix=/opt/rh/devtoolset-9/root/usr --mandir=/opt/rh/devtoolset-9/root/usr/share/man --infodir=/opt/rh/devtoolset-9/root/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --with-linker-hash-style=gnu --with-default-libstdcxx-abi=gcc4-compatible --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-9.3.1-20200408/obj-x86_64-redhat-linux/isl-install --disable-libmpx --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.1 20200408 (Red Hat 9.3.1-2) (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=4' '-D' '__CUDACC_VER_BUILD__=99' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=4' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_00001aac_00000000-7_CMakeCUDACompilerABI.cpp1.ii' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/cc1plus -E -quiet -v -I /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include -iprefix /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/ -D_GNU_SOURCE -D __CUDA_ARCH__=520 -D __CUDA_ARCH_LIST__=520 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=4 -D __CUDACC_VER_BUILD__=99 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=4 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeCUDACompilerABI.cu -o /tmp/tmpxft_00001aac_00000000-7_CMakeCUDACompilerABI.cpp1.ii -m64 -mtune=generic -march=x86-64]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=4' '-D' '__CUDACC_VER_BUILD__=99' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=4' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_00001aac_00000000-7_CMakeCUDACompilerABI.cpp1.ii' '-mtune=generic' '-march=x86-64']
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran lto --prefix=/opt/rh/devtoolset-9/root/usr --mandir=/opt/rh/devtoolset-9/root/usr/share/man --infodir=/opt/rh/devtoolset-9/root/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --with-linker-hash-style=gnu --with-default-libstdcxx-abi=gcc4-compatible --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-9.3.1-20200408/obj-x86_64-redhat-linux/isl-install --disable-libmpx --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.1 20200408 (Red Hat 9.3.1-2) (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=4' '-D' '__CUDACC_VER_BUILD__=99' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=4' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_00001aac_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/cc1plus -E -quiet -v -I /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include -iprefix /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/ -D_GNU_SOURCE -D __CUDA_ARCH_LIST__=520 -D __NV_LEGACY_LAUNCH -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=4 -D __CUDACC_VER_BUILD__=99 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=4 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeCUDACompilerABI.cu -o /tmp/tmpxft_00001aac_00000000-5_CMakeCUDACompilerABI.cpp4.ii -m64 -mtune=generic -march=x86-64]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=4' '-D' '__CUDACC_VER_BUILD__=99' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=4' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_00001aac_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-mtune=generic' '-march=x86-64']
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran lto --prefix=/opt/rh/devtoolset-9/root/usr --mandir=/opt/rh/devtoolset-9/root/usr/share/man --infodir=/opt/rh/devtoolset-9/root/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --with-linker-hash-style=gnu --with-default-libstdcxx-abi=gcc4-compatible --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-9.3.1-20200408/obj-x86_64-redhat-linux/isl-install --disable-libmpx --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.1 20200408 (Red Hat 9.3.1-2) (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/cc1plus -quiet -v -I /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include -iprefix /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/ -D_GNU_SOURCE -D __CUDA_ARCH__=520 -D __CUDA_ARCH_LIST__=520 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS /tmp/tmpxft_00001aac_00000000-6_CMakeCUDACompilerABI.cudafe1.cpp -quiet -dumpbase tmpxft_00001aac_00000000-6_CMakeCUDACompilerABI.cudafe1.cpp -m64 -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -Wno-psabi -version -o /tmp/ccdUd5Cn.s]
+        ignore line: [GNU C++14 (GCC) version 9.3.1 20200408 (Red Hat 9.3.1-2) (x86_64-redhat-linux)]
+        ignore line: [	compiled by GNU C version 9.3.1 20200408 (Red Hat 9.3.1-2)  GMP version 6.0.0  MPFR version 3.1.1  MPC version 1.0.1  isl version isl-0.16.1-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward"]
+        ignore line: [ignoring duplicate directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../lib/gcc/x86_64-redhat-linux/9/../../../../x86_64-redhat-linux/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/x86_64-redhat-linux]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../include/c++/9/backward]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++14 (GCC) version 9.3.1 20200408 (Red Hat 9.3.1-2) (x86_64-redhat-linux)]
+        ignore line: [	compiled by GNU C version 9.3.1 20200408 (Red Hat 9.3.1-2)  GMP version 6.0.0  MPFR version 3.1.1  MPC version 1.0.1  isl version isl-0.16.1-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: f9f1d407bd5ba6ce64aae66ae4d26681]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/as -v -I /wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include --64 -o CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o /tmp/ccdUd5Cn.s]
+        ignore line: [GNU assembler version 2.32 (x86_64-redhat-linux) using BFD version version 2.32-16.el7]
+        ignore line: [COMPILER_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=520' '-D' '__CUDA_ARCH_LIST__=520' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/wsu/el7/cuda/12.4/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64']
+        ignore line: [Linking CUDA executable cmTC_6b2fc]
+        ignore line: [/wsu/el7/pre-compiled/cmake/4.4.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6b2fc.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/wsu/el7/gnu9/9.1.0/root/usr/bin/g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran lto --prefix=/opt/rh/devtoolset-9/root/usr --mandir=/opt/rh/devtoolset-9/root/usr/share/man --infodir=/opt/rh/devtoolset-9/root/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --with-linker-hash-style=gnu --with-default-libstdcxx-abi=gcc4-compatible --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-9.3.1-20200408/obj-x86_64-redhat-linux/isl-install --disable-libmpx --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.1 20200408 (Red Hat 9.3.1-2) (GCC) ]
+        ignore line: [COMPILER_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_6b2fc' '-L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs' '-L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        link line: [ /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/collect2 -plugin /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/liblto_plugin.so -plugin-opt=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsyspPr.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6b2fc /lib/../lib64/crt1.o /lib/../lib64/crti.o /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../.. -v CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o /lib/../lib64/crtn.o]
+          arg [/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccsyspPr.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--no-add-needed] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_6b2fc] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o] ==> obj [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o]
+          arg [-L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs] ==> dir [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs]
+          arg [-L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib] ==> dir [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib]
+          arg [-L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9] ==> dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9]
+          arg [-L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc] ==> dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc]
+          arg [-L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64] ==> dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../..] ==> dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o] ==> ignore
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o] ==> obj [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        ignore line: [collect2 version 9.3.1 20200408 (Red Hat 9.3.1-2)]
+        link line: [/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/ld -plugin /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/liblto_plugin.so -plugin-opt=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsyspPr.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6b2fc /lib/../lib64/crt1.o /lib/../lib64/crti.o /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../.. -v CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o /lib/../lib64/crtn.o] ==> linker [/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/ld]
+        link line: [/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/ld -plugin /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/liblto_plugin.so -plugin-opt=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsyspPr.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6b2fc /lib/../lib64/crt1.o /lib/../lib64/crti.o /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../.. -v CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o /lib/../lib64/crtn.o] ==> linker architecture flags [-m;elf]
+        ignore line: [/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/ld -plugin /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/liblto_plugin.so -plugin-opt=/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsyspPr.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_6b2fc /lib/../lib64/crt1.o /lib/../lib64/crti.o /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs -L/wsu/el7/cuda/12.4/targets/x86_64-linux/lib -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../.. -v CMakeFiles/cmTC_6b2fc.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o /lib/../lib64/crtn.o]
+        linker tool for 'CUDA': /wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/ld -m;elf
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtbegin.o] ==> [/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9/crtbegin.o]
+        collapse obj [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/crtend.o] ==> [/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9/crtend.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs] ==> [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs]
+        collapse library dir [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib] ==> [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib]
+        collapse library dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9] ==> [/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9]
+        collapse library dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc] ==> [/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc]
+        collapse library dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../../../lib64] ==> [/wsu/el7/gnu9/9.1.0/root/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/wsu/el7/gnu9/9.1.0/root/usr/bin/../lib/gcc/x86_64-redhat-linux/9/../../..] ==> [/wsu/el7/gnu9/9.1.0/root/usr/lib]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl;stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9/crtbegin.o;/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/wsu/el7/cuda/12.4/targets/x86_64-linux/lib/stubs;/wsu/el7/cuda/12.4/targets/x86_64-linux/lib;/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc/x86_64-redhat-linux/9;/wsu/el7/gnu9/9.1.0/root/usr/lib/gcc;/wsu/el7/gnu9/9.1.0/root/usr/lib64;/lib64;/usr/lib64;/wsu/el7/gnu9/9.1.0/root/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/wsu/el7/pre-compiled/cmake/4.4.3/share/cmake-4.4/Modules/CMakeTestCUDACompiler.cmake:32 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:13 (project)"
+    message: |
+      Running the CUDA compiler's linker: "/wsu/el7/gnu9/9.1.0/root/usr/bin/../libexec/gcc/x86_64-redhat-linux/9/ld" "-v"
+      GNU ld version 2.32-16.el7
+...
